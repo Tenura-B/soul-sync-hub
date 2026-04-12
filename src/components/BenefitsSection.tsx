@@ -1,4 +1,4 @@
-import { Brain, Heart, Shield, Sparkles, Sun, Zap } from "lucide-react";
+import { Brain, Heart, Moon, Shield, Sparkles, Sun } from "lucide-react";
 import appSingle from "@/assets/app-single.png";
 
 const benefits = [
@@ -33,8 +33,6 @@ const benefits = [
     description: "Start your day with intention through energizing morning routines and gratitude practices.",
   },
 ];
-
-import { Moon } from "lucide-react";
 
 const BenefitsSection = () => {
   return (
