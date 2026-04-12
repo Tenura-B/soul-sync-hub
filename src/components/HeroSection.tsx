@@ -1,3 +1,4 @@
+import { Link } from "react-router-dom";
 import heroBg from "@/assets/hero-bg.jpg";
 
 const HeroSection = () => {
@@ -22,12 +23,12 @@ const HeroSection = () => {
             Discover guided meditations and calming soundscapes designed to help you unwind, 
             sleep better, and reconnect with your inner self — anytime, anywhere.
           </p>
-          <a
-            href="#how-it-works"
+          <Link
+            to="/how-it-works"
             className="inline-block px-8 py-3.5 rounded-full bg-gradient-gold text-primary-foreground font-medium text-lg hover:opacity-90 transition-opacity"
           >
             Explore Now
-          </a>
+          </Link>
         </div>
       </div>
     </section>
