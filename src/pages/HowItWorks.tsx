@@ -10,7 +10,8 @@ import {
   Timer,
   ChevronRight,
 } from "lucide-react";
-import appPhones from "@/assets/app-phones.png";
+import p1 from "@/assets/p1.png";
+import p3 from "@/assets/p3.png";
 
 const steps = [
   {
@@ -70,20 +71,33 @@ const HowItWorks = () => {
 
       {/* Hero */}
       <section className="pt-28 pb-16 section-fade">
-        <div className="container text-center">
-          <h1 className="text-4xl md:text-6xl font-serif font-bold text-foreground mb-6">
-            How <span className="text-gradient-gold">Soulsync</span> Works
-          </h1>
-          <p className="text-lg text-muted-foreground max-w-2xl mx-auto mb-10">
-            Four simple steps to transform your evenings into a sanctuary of calm and mindfulness.
-          </p>
-          <img
-            src={appPhones}
-            alt="Soulsync app screens"
-            className="max-w-md mx-auto w-full"
-            width={800}
-            height={900}
-          />
+        <div className="container">
+          <div className="grid md:grid-cols-2 gap-12 items-center">
+            <div className="text-left">
+              <h1 className="text-4xl md:text-6xl font-serif font-bold text-foreground mb-6">
+                How <span className="text-gradient-gold">Soulsync</span> Works
+              </h1>
+              <p className="text-lg text-muted-foreground max-w-2xl mb-10">
+                Four simple steps to transform your evenings into a sanctuary of calm and mindfulness.
+              </p>
+            </div>
+            <div className="flex justify-center relative">
+              <div className="relative w-full max-w-md">
+                <img
+                  src={p1}
+                  alt="Soulsync app screen 1"
+                  className="w-3/4 rounded-2xl z-10 relative"
+                  loading="lazy"
+                />
+                <img
+                  src={p3}
+                  alt="Soulsync app screen 2"
+                  className="w-3/4 rounded-2xl absolute -bottom-16 -right-36 z-20"
+                  loading="lazy"
+                />
+              </div>
+            </div>
+          </div>
         </div>
       </section>
 

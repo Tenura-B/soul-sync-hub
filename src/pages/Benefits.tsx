@@ -14,7 +14,6 @@ import {
   ChevronRight,
   Star,
 } from "lucide-react";
-import appSingle from "@/assets/app-single.png";
 
 const coreBenefits = [
   {
@@ -145,23 +144,13 @@ const Benefits = () => {
       {/* App showcase */}
       <section className="py-16 bg-card">
         <div className="container">
-          <div className="grid md:grid-cols-2 gap-12 items-center max-w-5xl mx-auto">
+          <div className="max-w-2xl mx-auto text-center">
+            <h2 className="text-3xl md:text-4xl font-serif font-bold text-foreground mb-8 text-center">
+              Everything you need in{" "}
+              <span className="text-gradient-gold">one app</span>
+            </h2>
             <div className="flex justify-center">
-              <img
-                src={appSingle}
-                alt="Soulsync meditation player"
-                className="max-w-xs w-full"
-                loading="lazy"
-                width={600}
-                height={700}
-              />
-            </div>
-            <div>
-              <h2 className="text-3xl md:text-4xl font-serif font-bold text-foreground mb-6">
-                Everything you need in{" "}
-                <span className="text-gradient-gold">one app</span>
-              </h2>
-              <ul className="space-y-4">
+              <ul className="space-y-4 text-left">
                 {[
                   "Guided meditations for every mood and moment",
                   "Layered ambient soundscapes you can customize",

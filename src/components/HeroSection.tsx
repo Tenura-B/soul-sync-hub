@@ -3,7 +3,7 @@ import heroBg from "@/assets/hero-bg.jpg";
 
 const HeroSection = () => {
   return (
-    <section id="home" className="relative min-h-screen flex items-center">
+    <section id="home" className="relative min-h-[80vh] md:min-h-screen flex items-center">
       <img
         src={heroBg}
         alt="Serene meditation in a zen garden"
@@ -15,8 +15,8 @@ const HeroSection = () => {
 
       <div className="relative container pt-20">
         <div className="max-w-2xl">
-          <h1 className="text-4xl md:text-6xl font-serif font-bold text-foreground leading-tight mb-6">
-            Find your inner peace with{" "}
+          <h1 className="text-3xl sm:text-4xl md:text-6xl font-serif font-bold text-foreground leading-tight mb-6">
+            Find Your Inner Peace With{" "}
             <span className="text-gradient-gold">Soulsync</span>
           </h1>
           <p className="text-lg text-muted-foreground mb-8 max-w-lg leading-relaxed">

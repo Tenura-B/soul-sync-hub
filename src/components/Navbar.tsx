@@ -4,9 +4,8 @@ import { Link, useLocation } from "react-router-dom";
 
 const navLinks = [
   { label: "Home", to: "/" },
-  { label: "How It Works", to: "/how-it-works" },
-  { label: "Benefits", to: "/benefits" },
-  { label: "Contact Us", to: "/#contact" },
+  { label: "How It Works", to: "/#how-it-works" },
+  { label: "Benefits", to: "/#benefits" },
 ];
 
 const Navbar = () => {
@@ -56,8 +55,8 @@ const Navbar = () => {
             )
           )}
           <Link
-            to="/#contact"
-            onClick={() => handleNavClick("/#contact")}
+            to="/#benefits"
+            onClick={() => handleNavClick("/#benefits")}
             className="px-5 py-2 rounded-full bg-gradient-gold text-primary-foreground text-sm font-medium hover:opacity-90 transition-opacity"
           >
             Get Started
